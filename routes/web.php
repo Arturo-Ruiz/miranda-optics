@@ -52,6 +52,10 @@ Route::middleware('auth')->group(function () {
     // Payment Methods routes
     Route::resource('payment-methods', App\Http\Controllers\PaymentMethodController::class)->except(['create', 'edit', 'show']);
 
+    // Day Rate routes
+    Route::get('/day-rate', [App\Http\Controllers\DayRateController::class, 'index'])->name('day-rate.index');
+    Route::post('/day-rate', [App\Http\Controllers\DayRateController::class, 'update'])->name('day-rate.update');
+
     Route::get('/profile', [ProfileController::class, 'edit'])->name('profile.edit');
     Route::patch('/profile', [ProfileController::class, 'update'])->name('profile.update');
     Route::delete('/profile', [ProfileController::class, 'destroy'])->name('profile.destroy');

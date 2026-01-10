@@ -12,9 +12,10 @@ export default defineConfig({
                 'resources/js/crystals.js',
                 'resources/js/mounts.js',
                 'resources/js/payment_methods.js',
+                'resources/js/day_rate.js',
             ],
             refresh: true,
         }),
-        
+
     ],
 });

@@ -30,6 +30,9 @@
                     <x-nav-link :href="route('payment-methods.index')" :active="request()->routeIs('payment-methods.*')">
                         {{ __('Métodos de Pago') }}
                     </x-nav-link>
+                    <x-nav-link :href="route('day-rate.index')" :active="request()->routeIs('day-rate.*')">
+                        {{ __('Tasa del Día') }}
+                    </x-nav-link>
                 </div>
             </div>
 
@@ -96,6 +99,12 @@
             </x-responsive-nav-link>
             <x-responsive-nav-link :href="route('mounts.index')" :active="request()->routeIs('mounts.*')">
                 {{ __('Monturas') }}
+            </x-responsive-nav-link>
+            <x-responsive-nav-link :href="route('payment-methods.index')" :active="request()->routeIs('payment-methods.*')">
+                {{ __('Métodos de Pago') }}
+            </x-responsive-nav-link>
+            <x-responsive-nav-link :href="route('day-rate.index')" :active="request()->routeIs('day-rate.*')">
+                {{ __('Tasa del Día') }}
             </x-responsive-nav-link>
         </div>
 
