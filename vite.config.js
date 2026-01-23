@@ -7,6 +7,7 @@ export default defineConfig({
             input: [
                 'resources/css/app.css',
                 'resources/css/sidebar.css',
+                'resources/css/modals.css',
                 'resources/js/app.js',
                 'resources/js/sidebar.js',
                 'resources/js/users.js',

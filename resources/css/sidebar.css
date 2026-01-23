@@ -261,3 +261,76 @@
         /* Show on mobile for menu toggle */
     }
 }
+
+/* ================================================
+   MAIN CONTENT & MOBILE HEADER STYLES
+   ================================================ */
+
+/* Main content wrapper - Desktop has left margin for sidebar */
+.main-content {
+    margin-left: 256px;
+    transition: margin-left 0.3s ease;
+}
+
+/* Mobile header - Only visible on mobile */
+.mobile-header {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 60px;
+    background: #ffffff;
+    border-bottom: 1px solid #e5e7eb;
+    z-index: 30;
+    /* Below modals (1040+) but above content */
+    align-items: center;
+    padding: 0 1rem;
+    gap: 1rem;
+}
+
+.mobile-menu-button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    background: transparent;
+    border: none;
+    color: #374151;
+    cursor: pointer;
+    border-radius: 0.5rem;
+    transition: background 0.2s ease;
+}
+
+.mobile-menu-button:hover {
+    background: #f3f4f6;
+}
+
+.mobile-header-logo {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    flex: 1;
+}
+
+/* Mobile responsive adjustments */
+@media (max-width: 768px) {
+    .mobile-header {
+        display: flex;
+    }
+
+    .main-content {
+        margin-left: 0 !important;
+        padding-top: 60px;
+    }
+
+    /* Prevent horizontal scroll */
+    body {
+        overflow-x: hidden;
+    }
+
+    .min-h-screen {
+        overflow-x: hidden;
+    }
+}

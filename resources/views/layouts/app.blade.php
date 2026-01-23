@@ -12,14 +12,27 @@
         <link href="https://fonts.bunny.net/css?family=figtree:400,500,600&display=swap" rel="stylesheet" />
 
         <!-- Scripts -->
-        @vite(['resources/css/app.css', 'resources/css/sidebar.css', 'resources/js/app.js', 'resources/js/sidebar.js'])
+        @vite(['resources/css/app.css', 'resources/css/sidebar.css', 'resources/css/modals.css', 'resources/js/app.js', 'resources/js/sidebar.js'])
     </head>
     <body class="font-sans antialiased">
         <div class="min-h-screen bg-gray-100">
             @include('layouts.sidebar')
 
+            <!-- Mobile Header with Hamburger -->
+            <div class="mobile-header">
+                <button id="sidebarToggle" class="mobile-menu-button" aria-label="Toggle menu">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                    </svg>
+                </button>
+                <div class="mobile-header-logo">
+                    <x-application-logo class="w-8 h-8" />
+                    <span class="font-semibold text-gray-800">Miranda Optics</span>
+                </div>
+            </div>
+
             <!-- Main Content Wrapper -->
-            <div class="main-content" style="margin-left: 256px;">
+            <div class="main-content">
                 <!-- Page Heading -->
                 @isset($header)
                     <header class="bg-white shadow">
@@ -35,14 +48,5 @@
                 </main>
             </div>
         </div>
-
-        <style>
-            /* Responsive adjustment for mobile */
-            @media (max-width: 768px) {
-                .main-content {
-                    margin-left: 0 !important;
-                }
-            }
-        </style>
     </body>
 </html>

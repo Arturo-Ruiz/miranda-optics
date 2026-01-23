@@ -1,0 +1,48 @@
+/* ================================================
+   MODAL CENTERING & Z-INDEX FIXES
+   ================================================
+   Ensures Bootstrap modals are properly centered
+   and appear above sidebar/header
+   ================================================ */
+
+/* Override Bootstrap modal dialog positioning */
+.modal-dialog {
+    margin-left: auto !important;
+    margin-right: auto !important;
+}
+
+/* Ensure modal is centered on all screen sizes */
+.modal {
+    padding-left: 0 !important;
+    padding-right: 0 !important;
+}
+
+/* Ensure modal backdrop and content are above sidebar */
+.modal-backdrop {
+    z-index: 1040 !important;
+}
+
+.modal {
+    z-index: 1050 !important;
+}
+
+/* Remove any margin interference from sidebar layout */
+.main-content .modal,
+.main-content .modal-dialog {
+    margin-left: auto !important;
+    margin-right: auto !important;
+}
+
+/* Prevent body scroll when modal is open */
+body.modal-open {
+    overflow: hidden;
+    padding-right: 0 !important;
+}
+
+/* Mobile adjustments */
+@media (max-width: 767px) {
+    .modal-dialog {
+        margin: 0.5rem;
+        max-width: calc(100% - 1rem);
+    }
+}
