@@ -26,8 +26,7 @@
                     </svg>
                 </button>
                 <div class="mobile-header-logo">
-                    <x-application-logo class="w-8 h-8" />
-                    <span class="font-semibold text-gray-800">Miranda Optics</span>
+                    <span class="font-semibold text-gray-800">Óptica Miranda</span>
                 </div>
             </div>
 

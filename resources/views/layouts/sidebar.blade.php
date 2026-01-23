@@ -3,8 +3,8 @@
     <!-- Sidebar Header -->
     <div class="sidebar-header">
         <div class="sidebar-logo">
-            <x-application-logo class="sidebar-logo-img" />
-            <span class="sidebar-logo-text">Miranda Optics</span>
+            <x-application-logo class="h-20" />
+            <span class="sidebar-logo-text">Óptica Miranda</span>
         </div>
     </div>
 
