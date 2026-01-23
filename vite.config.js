@@ -6,7 +6,9 @@ export default defineConfig({
         laravel({
             input: [
                 'resources/css/app.css',
+                'resources/css/sidebar.css',
                 'resources/js/app.js',
+                'resources/js/sidebar.js',
                 'resources/js/users.js',
                 'resources/js/patients.js',
                 'resources/js/crystals.js',

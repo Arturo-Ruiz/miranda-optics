@@ -14,7 +14,7 @@
     </x-slot>
 
     <div class="py-12">
-        <div class="max-w-7xl mx-auto sm:px-6 lg:px-8">
+        <div class="px-4 sm:px-6 lg:px-8">
             <!-- Success/Error Messages -->
             <div id="messageContainer" class="mb-4 hidden">
                 <div id="messageContent" class="rounded-md p-4"></div>
